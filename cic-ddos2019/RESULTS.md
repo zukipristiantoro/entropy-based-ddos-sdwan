@@ -82,7 +82,7 @@ rerouting) tetap tidak tervalidasi dataset ini.
 ## Yang ter-push ke repo
 
 Script unduh/analisis, laporan ini, tabel ringkasan, dan subset
-representatif utuh 03-11/Portmap.csv terbagi 6 bagian CSV
-(data/03-11/Portmap_part00–05.csv, gabung dengan cat). File subset
+representatif utuh 03-11/Portmap.csv terbagi 16 bagian CSV
+(data/03-11/Portmap_part00–15.csv, gabung dengan cat). File subset
 lain (total 1,14 GB) tidak di-push karena batas ukuran unggah;
 script download_cic.py mengambilnya dari mirror.
