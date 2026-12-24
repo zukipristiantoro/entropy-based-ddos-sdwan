@@ -1,0 +1,17 @@
+parameter,value,variant,detection_mean_pct,detection_min_pct,flash_alarm_pct,fpr_pct
+ewma_k,2.0,ip_only,100.0,100.0,100.0,3.4166666666666665
+ewma_k,2.0,and_honest,67.5925925925926,2.777777777777778,1.527777777777778,0.25
+ewma_k,2.0,two_stage_confirm,100.0,100.0,1.527777777777778,0.25
+ewma_k,3.0,ip_only,100.0,100.0,100.0,0.4166666666666667
+ewma_k,3.0,and_honest,66.75925925925927,0.2777777777777778,0.0,0.0
+ewma_k,3.0,two_stage_confirm,100.0,100.0,0.0,0.0
+ewma_k,4.0,ip_only,100.0,100.0,100.0,0.0
+ewma_k,4.0,and_honest,66.66666666666667,0.0,0.0,0.0
+ewma_k,4.0,two_stage_confirm,100.0,100.0,0.0,0.0
+ewma_k,5.0,ip_only,100.0,100.0,100.0,0.0
+ewma_k,5.0,and_honest,66.66666666666667,0.0,0.0,0.0
+ewma_k,5.0,two_stage_confirm,100.0,100.0,0.0,0.0
+icmp_share_thr,0.01,two_stage_confirm,100.0,100.0,0.0,0.0
+icmp_share_thr,0.05,two_stage_confirm,100.0,100.0,0.0,0.0
+icmp_share_thr,0.1,two_stage_confirm,100.0,100.0,0.0,0.0
+icmp_share_thr,0.2,two_stage_confirm,100.0,100.0,0.0,0.0
