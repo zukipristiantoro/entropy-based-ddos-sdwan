@@ -42,9 +42,11 @@ synthetic dataset of 63,360 one-second windows:
 ## Repository layout
 
 - `simulator/` — Python SD-WAN simulator (3 WAN links, 350 Mbps aggregate),
-  experiment runner, labelled synthetic dataset
-  (`dataset_synthetic.csv`, 63,360 rows), summary tables, statistics,
-  figures.
+  experiment runner, labelled synthetic dataset (63,360 rows, stored as
+  `dataset_synthetic_part1.csv` … `dataset_synthetic_part3.csv` because of
+  upload size limits; reassemble with
+  `head -1 simulator/dataset_synthetic_part1.csv > simulator/dataset_synthetic.csv && tail -n +2 -q simulator/dataset_synthetic_part*.csv >> simulator/dataset_synthetic.csv`),
+  summary tables, statistics, figures.
 - `port-entropy/` — detector-variant study (destination-IP only, port
   only, AND, OR, two-stage), mitigation-policy rerun, sensitivity tables,
   figures.
