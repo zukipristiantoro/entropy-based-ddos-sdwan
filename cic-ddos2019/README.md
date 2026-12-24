@@ -5,7 +5,18 @@ management" (entropy threshold detection, rate limiting, traffic rerouting).
 Folder ini adalah jalur validasi deteksi entropy pada dataset publik
 CIC-DDoS2019. Detail akses/lisensi/keputusan: [ACCESS.md](ACCESS.md).
 
-## Status (2026-12-24)
+## Status (2026-12-25) — subset mirror terunduh dan dianalisis
+
+Atas instruksi user, subset CIC-DDoS2019 diambil dari mirror (Kaggle
+dhoogla/cicddos2019 terhalang proxy mesin; file sama dari mirror
+Hugging Face baalajimaestro/CICDDoS2019), dianalisis, dan hasilnya di
+RESULTS.md: tahap waspada entropy IP tujuan tertransfer sebagian,
+konfirmasi entropy port tidak tertransfer ke record flow CIC.
+Portmap.csv utuh ada di data/03-11/ terbagi 6 bagian; file subset
+lain diambil dengan download_cic.py. Catatan status lama di bawah
+tetap dipertahankan sebagai riwayat akses resmi.
+
+## Status lama (2026-12-24)
 
 **Terhalang formulir akses resmi — belum ada data, belum ada hasil deteksi.**
 

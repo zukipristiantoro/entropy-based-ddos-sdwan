@@ -155,3 +155,17 @@ Alternatif yang butuh keputusan eksplisit user/parent (tidak dilakukan diam-diam
 memakai CSE-CIC-IDS2018 dari S3 publik AWS (tanpa formulir, ada skenario DDoS,
 tetapi bukan CIC-DDoS2019 dan label/serangannya berbeda), atau mengizinkan
 pengambilan dari mirror pihak ketiga yang diizinkan lisensi CIC dengan sitasi.
+
+## 7. Pembaruan 2026-12-25 — mirror dipakai atas instruksi user
+
+User menunjuk mirror Kaggle `dhoogla/cicddos2019` (lisensi halaman
+Kaggle CC BY-NC-SA 4.0) dan menginstruksikan dataset diambil, dianalisis,
+dan di-push ke repo entropy-based-ddos-sdwan. kagglehub terpasang di
+venv terisolasi, tetapi unduhan gagal: proxy mesin memblokir
+kaggle.com/api.kaggle.com (404/disconnect, terverifikasi). File CSV
+per serangan yang sama diambil dari mirror Hugging Face
+`baalajimaestro/CICDDoS2019` (tanpa lisensi tercantum). Subset 4 file
+1,14 GB terunduh ke data/, dianalisis dengan analyze_cic.py dan
+two_stage_cic.py; hasil dan keterbatasannya di RESULTS.md. Provenance
+dan sitasi wajib Sharafaldin et al. 2019 (DOI 10.1109/CCST.2019.8888419)
+tetap dicantumkan di semua keluaran.

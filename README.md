@@ -53,9 +53,15 @@ synthetic dataset of 63,360 one-second windows:
 - `mininet/` — Mininet/OVS packet-level validation package (topology,
   hping3/iperf3 scenarios, detector, tc-based mitigation). **Not yet
   tested end-to-end**; see `mininet/README.md` for the smoke test.
-- `cic-ddos2019/` — analysis script for validating detection on the public
-  CIC-DDoS2019 dataset once access is granted through the official UNB
-  form; no CIC data is included here.
+- `cic-ddos2019/` — validation on a CIC-DDoS2019 subset (mirror of the
+  CIC/UNB dataset; cite Sharafaldin et al., ICCST 2019,
+  DOI 10.1109/CCST.2019.8888419): download and analysis scripts, results
+  in `cic-ddos2019/RESULTS.md`, and the complete 03-11/Portmap.csv
+  split into 6 CSV parts under `cic-ddos2019/data/03-11/`
+  (reassemble with `cat cic-ddos2019/data/03-11/Portmap_part*.csv > Portmap.csv`).
+  The alert stage (destination-IP entropy collapse) transferred
+  partially; the port-entropy confirmation did not transfer to
+  flow-level CIC records — see RESULTS.md for the honest numbers.
 - `docs/REPORT.md` — full experiment report (in Indonesian), including the
   port-entropy addendum and all limitations.
 
@@ -83,8 +89,10 @@ folder's README; rerunning regenerates the dataset, tables, and figures.
   ICMP-share separation is not yet validated on real traffic.
 - Flash crowds to a single service port and random-port attacks are not
   modelled; mitigation is idealised.
-- Packet-level (Mininet) and public-dataset (CIC-DDoS2019) validation are
-  planned follow-ups, packaged in this repository but not yet run.
+- Packet-level (Mininet) validation is still pending, and the
+  CIC-DDoS2019 flow-level validation only partially supports the
+  detector (alert stage yes, port-entropy confirmation no; see
+  `cic-ddos2019/RESULTS.md`).
 
 ## Funding
 

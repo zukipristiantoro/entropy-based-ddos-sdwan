@@ -113,9 +113,11 @@ def load_flows(path, chunksize=200_000):
     df = pd.concat(frames, ignore_index=True)
     # Timestamp CICFlowMeter lazimnya 'DD/MM/YYYY HH:MM:SS' atau ISO; coba
     # dayfirst dulu, fallback inferensi pandas. Baris gagal parse dibuang+dicatat.
-    ts = pd.to_datetime(df["ts"], dayfirst=True, errors="coerce")
+    # Mirror Kaggle/HF memakai ISO 'YYYY-MM-DD HH:MM:SS.ffffff'; dayfirst=True
+    # akan menukar bulan/tanggal ISO, jadi coba parse ISO dulu.
+    ts = pd.to_datetime(df["ts"], errors="coerce", format="ISO8601")
     if ts.isna().mean() > 0.5:
-        ts = pd.to_datetime(df["ts"], errors="coerce")
+        ts = pd.to_datetime(df["ts"], dayfirst=True, errors="coerce")
     n_bad = int(ts.isna().sum())
     df = df.assign(ts=ts).dropna(subset=["ts"]).sort_values("ts")
     df["label"] = df["label"].astype(str).str.strip()
@@ -306,7 +308,7 @@ def main():
 
     all_windows, summary_rows = [], []
     for path in args.csv:
-        name = os.path.basename(path)
+        name = path.replace(os.sep, "_")
         df = load_flows(path)
         win = windowize(df, args.window, name)
         calib = (win["frac_attack"] == 0.0) & (win["n_flows"] >= args.min_flows)
