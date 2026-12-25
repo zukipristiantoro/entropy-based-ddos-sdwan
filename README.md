@@ -57,7 +57,7 @@ synthetic dataset of 63,360 one-second windows:
   CIC/UNB dataset; cite Sharafaldin et al., ICCST 2019,
   DOI 10.1109/CCST.2019.8888419): download and analysis scripts, results
   in `cic-ddos2019/RESULTS.md`, and the complete 03-11/Portmap.csv
-  split into 16 CSV parts under `cic-ddos2019/data/03-11/`
+  split into 17 CSV parts under `cic-ddos2019/data/03-11/` (part00 as 00a/00b)
   (reassemble with `cat cic-ddos2019/data/03-11/Portmap_part*.csv > Portmap.csv`).
   The alert stage (destination-IP entropy collapse) transferred
   partially; the port-entropy confirmation did not transfer to
