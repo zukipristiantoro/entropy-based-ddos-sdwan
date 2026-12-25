@@ -2,9 +2,6 @@
 
 Reproducibility package for the manuscript *"Entropy-based DDoS detection and
 mitigation for SD-WAN traffic management"* by Zuki Pristiantoro Putro,
-Hesmi Aria Yanti, and Syifa Nurgaida Yutia (Department of Information
-Technology, School of Computing, Telkom University, Jakarta, Indonesia),
-prepared for Jurnal RESTI.
 
 ## Method in brief
 
@@ -88,15 +85,10 @@ folder's README; rerunning regenerates the dataset, tables, and figures.
 - The traffic generator has zero legitimate ICMP baseline, so the
   ICMP-share separation is not yet validated on real traffic.
 - Flash crowds to a single service port and random-port attacks are not
-  modelled; mitigation is idealised.
+  modeled; mitigation is idealized.
 - Packet-level (Mininet) validation is still pending, and the
   CIC-DDoS2019 flow-level validation only partially supports the
   detector (alert stage yes, port-entropy confirmation no; see
   `cic-ddos2019/RESULTS.md`).
 
-## Funding
 
-This research was funded by the Directorate of Research and Community
-Service (PPM) of Telkom University through the Beginner Lecturer Research
-Scheme (Skema Penelitian Dosen Pemula), grant number
-6692/LIT06/PPM-LIT/2026.
