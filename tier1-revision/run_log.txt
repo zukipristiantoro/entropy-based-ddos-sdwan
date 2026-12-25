@@ -1,0 +1,4 @@
+python3 run_tier1.py
+seed 1-12; exp1 skenario ['flash_crowd', 'udp_flood_medium', 'udp_flood_high', 'syn_flood_medium', 'syn_flood_high', 'icmp_flood_medium', 'icmp_flood_high']; exp2 flash single/multi port; exp3 legit_icmp_share 0/0.01/0.05/0.15
+sanity oracle vs lama max|diff|=0.00e+00
+durasi 13.6 detik, python 3.12.3, numpy 1.26.4, pandas 2.1.4
